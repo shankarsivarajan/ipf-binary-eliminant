@@ -52,7 +52,7 @@ def eliminant(T, n):
     """Compute the integer polynomial E(psi) (up to clearing denominators) for a 2 x 2 x K table."""
     strata, n11 = data(T, n)
     K = len(strata)
-    deg = K * 2 ** (K - 1)  # Theorem 3.2(2): exact degree of E(psi)
+    deg = K * 2 ** (K - 1)  # Theorem 3.3(2): exact degree of E(psi)
     xs = list(range(deg + 1))
     ys = [E_at(strata, n11, flint.fmpq(x)) for x in xs]
     if hasattr(flint.fmpq_poly, "interpolate"):
